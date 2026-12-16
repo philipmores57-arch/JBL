@@ -1,0 +1,6 @@
+{
+  "name": "JBL",
+  "description": "JBL Sound Platform — Audio hardware lineup, member wallet dashboard, and acoustic portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
